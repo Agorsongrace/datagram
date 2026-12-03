@@ -1,19 +1,7 @@
-"""
-Datagram UDP Client (SOCK_DGRAM)
-Used by bridge.py for browser-connected clients and runnable standalone via CLI.
-Implements connectionless UDP send/receive, heartbeats, application-layer ACKs,
-limited-retry retransmission, duplicate detection, out-of-order tracking,
-and real UDP packet-loss simulation.
-"""
 
 from __future__ import annotations
 
-import argparse
-import json
-import os
-import random
-import socket
-import sys
+
 import threading
 import time
 import uuid
